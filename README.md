@@ -31,7 +31,7 @@ Install my-project with npm
 ## Live Preview & Repositories
 - 🚀 Live Site: https://3d-models-hub-11.netlify.app/
 - 💻 Client Repo: https://github.com/tanimahamed07/3d-models-hub-client.git
-- 🛠️ Server Repo: https://github.com/tanimahamed07/assignment-10-server
+- 🛠️ Server Repo: https://github.com/tanimahamed07/3d-models-hub-server.git
 
 
 ## Author
