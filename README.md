@@ -29,7 +29,7 @@ Install my-project with npm
     
 
 ## Live Preview & Repositories
-- 🚀 Live Site: https://cute-tarsier-057813.netlify.app/
+- 🚀 Live Site: https://3d-models-hub-11.netlify.app/
 - 💻 Client Repo: https://github.com/tanimahamed07/assignment-10-client
 - 🛠️ Server Repo: https://github.com/tanimahamed07/assignment-10-server
 
