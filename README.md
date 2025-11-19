@@ -22,7 +22,7 @@
 Install my-project with npm
 
 ```bash
-  git clone https://github.com/tanimahamed07/assignment-10-client.git
+  git clone https://github.com/tanimahamed07/3d-models-hub-client.git
   cd my-project
   npm install
 ```
